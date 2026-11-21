@@ -23,6 +23,8 @@ Desktop.ini
 .env.production.local
 *.pem
 *.key
+.venv/
+venv/
 
 # Ignore IDE and editor directories
 # VS Code
@@ -33,5 +35,18 @@ Desktop.ini
 .idea/
 *.iws
 
-# documentation directory
-/doc
+# device specific documentation
+/resources
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Build and simulation artifacts
+build/
+dist/
+*.egg-info/
+vectors/
+
+# Testing cache
+.pytest_cache/
