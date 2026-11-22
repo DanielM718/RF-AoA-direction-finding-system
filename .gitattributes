@@ -1,0 +1,20 @@
+# Default line endings
+* text=auto eol=lf
+
+# HDL source files
+*.sv text eol=lf
+*.v text eol=lf
+*.vh text eol=lf
+*.svh text eol=lf
+
+# FPGA scripts and constraints
+*.tcl text eol=lf
+*.xdc text eol=lf
+
+# Python and Bash
+*.py text eol=lf
+*.sh text eol=lf
+
+# Windows batch scripts
+*.bat text eol=crlf
+*.cmd text eol=crlf
